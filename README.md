@@ -52,3 +52,10 @@ Java·Spring Boot와 React·TypeScript로 개인·팀 프로젝트를 만들며 
 - 세명대학교 스마트IT학부 (2027년 2월 졸업 예정)
 - 쌍용교육센터 Java Full-Stack 개발자 양성과정 (2026.07 – 2026.12 수료 예정)
 - 2026 우연한식탁 MVP 개발 해커톤 우수상 (2026.10)
+
+<br>
+
+## 연락처
+
+- 이메일: [tonytony1424@gmail.com](mailto:tonytony1424@gmail.com)
+- 포트폴리오: [hdg3383.com](https://hdg3383.com)
