@@ -30,14 +30,14 @@ Java·Spring Boot와 React·TypeScript로 개인·팀 프로젝트를 만들며 
 | 프로젝트 | 한 줄 소개 | 역할 | 링크 |
 |---|---|---|---|
 | **K-Gloves** | 실제 회사((주)디앵커)가 쓰는 B2B 발주 사이트·사내 백오피스. 10일 만에 첫 배포, 목록 PDF 280초 → 2~3초 | 1인 개발·운영 | [사이트](https://k-gloves.netlify.app) · 코드 비공개 |
-| **STAR** | 가상 회사 홈페이지와 사내 인트라넷. 테스트 946개를 통과한 커밋만 Docker로 배포 | 1인 개발 | [사이트](https://star.hdg3383.com) |
+| **STAR** | 가상 회사 홈페이지와 사내 인트라넷. 테스트 946개를 통과한 커밋만 Docker로 배포 | 1인 개발 | [사이트](https://star.hdg3383.com) · 코드 비공개 |
 | **미니닥** | 서울 병원급 270곳의 대상포진 예방접종 가격 비교 웹. 공공데이터 수집, SEO | 1인 개발 | [저장소](https://github.com/hodogu-021025/minidak) |
 | **Saylo** | 채팅·버튼·음성으로 배달 주문·식당 예약을 하는 챗봇. 외부 AI API 없이 10가지 의도 처리 | 기획·개발 1인 | [사이트](https://sayloorder.com) · [저장소](https://github.com/hodogu-021025/RCS) |
 | **우연한 식탁** | 처음 만나는 4~6명을 한 테이블로 매칭하는 소셜다이닝 앱. 매칭 엔진을 순수 함수로 만들어 테스트 163개로 검증, 해커톤 우수상 | 1인 개발 | [사이트](https://wytable.vercel.app) · 코드 비공개 |
 | **haru-island** | 공유 캘린더와 AI 일정 등록 플래너 (진행 중) | 7인 팀 · 팀장 | [저장소](https://github.com/hodogu-021025/haru-island) |
 | **볼파크 티켓** | KBO 야구 티켓 예매. Redis Lua로 좌석 동시 선택 제어, PR 40개 중 33개 리뷰·병합 | 6인 팀 · 팀장 | [저장소](https://github.com/Kwonoyoon/Baseball-Ticket-Reservation) |
-| **이음 그룹웨어** | 사내 그룹웨어. API 연동 문서와 공통 레이아웃 담당 | 6인 팀 · 프론트 리드 | [저장소](https://github.com/fds213/Spring_Project_1) |
-| **OOTD** | 의류 탐색부터 장바구니·모의 주문까지 동작하는 React 쇼핑몰. Docker 이미지와 CI로 배포 | 팀 프로젝트 | [사이트](https://ootd.hdg3383.com) · [저장소](https://github.com/hodogu-021025/ootd) |
+| **이음 그룹웨어** | 사내 그룹웨어. API 연동 문서와 공통 레이아웃 담당 | 6인 팀 · 프론트 리드 | [저장소](https://github.com/fds213/IEUM) |
+| **OOTD** | 의류 탐색부터 장바구니·모의 주문까지 동작하는 React 쇼핑몰. Docker 이미지와 CI로 배포 | 4인 팀 · 팀장 | [사이트](https://ootd.hdg3383.com) · [저장소](https://github.com/hodogu-021025/ootd) |
 
 <br>
 
